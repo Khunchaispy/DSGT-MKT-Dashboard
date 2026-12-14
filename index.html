@@ -58,10 +58,10 @@
   .section-sub { animation: riseIn .9s .15s ease both; }
   @keyframes riseIn { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
   .section-sub { text-align: center; color: var(--muted); margin: 0 0 40px; font-size: .95rem; }
-  .grid { display: grid; gap: 28px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); justify-items: center; }
+  .grid { display: grid; gap: 20px; grid-template-columns: repeat(4, minmax(0, 1fr)); justify-items: center; }
 
   /* ---------- flip card ---------- */
-  .scene { width: 100%; max-width: 300px; height: 420px; perspective: 1200px; outline: none; cursor: pointer; scroll-margin-top: 20px; }
+  .scene { width: 100%; max-width: 280px; height: 400px; perspective: 1200px; outline: none; cursor: pointer; scroll-margin-top: 20px; }
   .flipper { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform .7s cubic-bezier(.4,.2,.2,1); }
   .scene.flipped .flipper { transform: rotateY(180deg); }
   .scene:focus-visible { outline: 3px solid var(--aqua); outline-offset: 4px; border-radius: 18px; }
@@ -86,6 +86,9 @@
   .btn.off { background: var(--line); color: var(--muted); pointer-events: none; }
 
   .flip-hint { text-align: center; color: var(--muted); font-size: .85rem; margin: 40px 0 0; }
+
+  @media (max-width: 1000px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 560px) { .grid { grid-template-columns: 1fr; } }
 
   @media (hover: hover) and (pointer: fine) {
     .scene:hover .flipper { transform: rotateY(180deg); }
@@ -406,22 +409,24 @@
           <div class="face front">
             <div class="art">
               <svg viewBox="0 0 200 140" aria-hidden="true">
-                <path d="M30,80 L100,30 L170,80 L170,120 L30,120 Z" fill="#fff" fill-opacity=".95"/>
-                <path d="M30,80 L100,30 L170,80" fill="none" stroke="#0a0a0b" stroke-width="5" stroke-linejoin="round"/>
-                <rect x="84" y="88" width="32" height="32" fill="#0a0a0b" fill-opacity=".5"/>
-                <circle cx="150" cy="36" r="16" fill="#0a0a0b"/>
-                <text x="150" y="41" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#7DCFDA">฿</text>
+                <path d="M72,52 Q72,24 100,24 Q128,24 128,52" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+                <rect x="54" y="48" width="92" height="82" rx="12" fill="#fff" fill-opacity=".95"/>
+                <text x="100" y="106" text-anchor="middle" font-family="system-ui, sans-serif" font-size="34" font-weight="700" fill="#0a0a0b" fill-opacity=".75">฿</text>
+                <g transform="translate(118,86) rotate(-14)">
+                  <path d="M0,0 H36 L48,12 L36,24 H0 Z" fill="#0a0a0b"/>
+                  <circle cx="9" cy="12" r="3.5" fill="#7DCFDA"/>
+                </g>
               </svg>
             </div>
             <div class="body">
-              <div class="tags"><span class="tag">Price</span><span class="tag">E-Commerce</span><span class="tag">Manual</span></div>
+              <div class="tags"><span class="tag">Price</span><span class="tag">Online</span><span class="tag">WC</span><span class="tag">BC</span></div>
               <h3 class="card-title">E-Commerce Price Tracking</h3>
               <div class="hint">Hover or tap to see details</div>
             </div>
           </div>
           <div class="face back">
             <div>
-              <div class="tags"><span class="tag">Price</span><span class="tag">E-Commerce</span><span class="tag">Manual</span></div>
+              <div class="tags"><span class="tag">Price</span><span class="tag">Online</span><span class="tag">WC</span><span class="tag">BC</span></div>
               <h3 class="card-title">E-Commerce Price Tracking</h3>
               <p class="desc">Manual price tracking across e-commerce platforms.</p>
             </div>

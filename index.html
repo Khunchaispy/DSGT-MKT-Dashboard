@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Dashboard Hub</title>
-<meta name="claude:search" content="Landing page for three dashboards in a black and Pantone Aqua Splash 2027 theme. It has a header photo carousel of data and marketing illustrations, three vertical flip cards (Combined Market, EC Market, WC U&A Tracking), a weekly article list and a footer. English language.">
+<meta name="claude:search" content="Landing page for three dashboards in a black and Pantone Aqua Splash 2027 theme. It has a header photo carousel of data and marketing illustrations, three vertical flip cards (WC Combined Market Sales, EC Market, WC U&A Tracking), a weekly article list and a footer. English language.">
 <style>
   /* Pantone 2027 Aqua Splash (14-4812 TCX) as accent, set against black */
   :root {
@@ -102,6 +102,8 @@
   .article-list a:hover { color: var(--aqua); text-decoration: underline; }
   .article-list p { margin: 4px 0 0; color: var(--muted); font-size: .92rem; line-height: 1.5; }
   .article-list time { color: var(--aqua); font-size: .82rem; white-space: nowrap; }
+  .article-list .read { display: inline-block; margin-top: 8px; color: var(--aqua); font-size: .85rem; font-weight: 600; text-decoration: none; }
+  .article-list .read:hover { text-decoration: underline; }
   .articles-note { text-align: center; color: var(--muted); font-size: .8rem; margin: 16px 0 0; }
   @media (max-width: 640px) {
     .article-list li { grid-template-columns: 48px 1fr; gap: 14px; }
@@ -135,8 +137,9 @@
       <div class="topbar-inner">
         <a class="logo" href="#top"><span class="logo-mark">DSGT</span>Dashboard Hub</a>
         <nav class="menu">
-          <a href="#combined">Combined Market</a>
+          <a href="#combined">WC Combined Market Sales</a>
           <a href="#ec">EC Market</a>
+          <a href="#ecommerce">E-Commerce Price Tracking</a>
           <a href="#wc">WC U&amp;A Tracking</a>
         </nav>
       </div>
@@ -397,35 +400,64 @@
         </div>
       </div>
 
+      <!-- Card 4: E-Commerce Price Tracking -->
+      <div class="scene" id="ecommerce" role="button" tabindex="0" aria-label="E-Commerce Price Tracking" style="--grad:linear-gradient(135deg,#0a0a0b 0%,#7DCFDA 100%);">
+        <div class="flipper">
+          <div class="face front">
+            <div class="art">
+              <svg viewBox="0 0 200 140" aria-hidden="true">
+                <path d="M30,80 L100,30 L170,80 L170,120 L30,120 Z" fill="#fff" fill-opacity=".95"/>
+                <path d="M30,80 L100,30 L170,80" fill="none" stroke="#0a0a0b" stroke-width="5" stroke-linejoin="round"/>
+                <rect x="84" y="88" width="32" height="32" fill="#0a0a0b" fill-opacity=".5"/>
+                <circle cx="150" cy="36" r="16" fill="#0a0a0b"/>
+                <text x="150" y="41" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#7DCFDA">฿</text>
+              </svg>
+            </div>
+            <div class="body">
+              <div class="tags"><span class="tag">Price</span><span class="tag">E-Commerce</span><span class="tag">Manual</span></div>
+              <h3 class="card-title">E-Commerce Price Tracking</h3>
+              <div class="hint">Hover or tap to see details</div>
+            </div>
+          </div>
+          <div class="face back">
+            <div>
+              <div class="tags"><span class="tag">Price</span><span class="tag">E-Commerce</span><span class="tag">Manual</span></div>
+              <h3 class="card-title">E-Commerce Price Tracking</h3>
+              <p class="desc">Manual price tracking across e-commerce platforms.</p>
+            </div>
+            <a class="btn" href="dashboards/ecommerce-price-tracking.html">Open Dashboard →</a>
+          </div>
+        </div>
+      </div>
+
     </div>
     <p class="flip-hint">Please hover over a card or tap it to flip and see more details</p>
 
     <section class="articles" aria-labelledby="articles-title">
       <h2 class="articles-title" id="articles-title">Weekly Articles</h2>
-      <p class="articles-sub">อัปเดตสัปดาห์ของ 7–13 ธ.ค. 2026</p>
+      <p class="articles-sub">Week of 7–13 Dec 2026</p>
       <ul class="article-list" id="articleList">
         <li>
-          <svg viewBox="0 0 56 56" aria-hidden="true"><rect width="56" height="56" rx="10" fill="#0a0a0b"/><rect x="11" y="30" width="8" height="14" rx="2" fill="#7DCFDA"/><rect x="24" y="30" width="8" height="14" rx="2" fill="#3FA7B5"/><rect x="37" y="30" width="8" height="14" rx="2" fill="#7DCFDA"/><line x1="8" y1="25" x2="48" y2="25" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
-          <div><a href="https://claude.ai/artifact/HhuQRuozKi2S8WmKUrKiy3">งบการตลาดปี 2570 ไม่เพิ่ม (Marketing budgets flat for 2027)</a><p>ผู้บริหารการตลาด 78.99%* วางแผนไม่เพิ่มงบปี 2027 และคาดว่างบจะลดลงเฉลี่ย 3.32%*</p></div>
-          <time datetime="2026-12-07">7 Dec 2026</time>
-        </li>
-        <li>
           <svg viewBox="0 0 56 56" aria-hidden="true"><rect width="56" height="56" rx="10" fill="#7DCFDA"/><rect x="12" y="14" width="32" height="24" rx="6" fill="#0a0a0b"/><path d="M22 38 L28 44 L34 38" fill="#0a0a0b"/><circle cx="22" cy="26" r="3" fill="#7DCFDA"/><circle cx="34" cy="26" r="3" fill="#7DCFDA"/></svg>
-          <div><a href="https://claude.ai/artifact/BejWDDdidAWxACuk4dVKRe">Social commerce และไลฟ์สตรีมมิ่ง (Social commerce and livestreams)</a><p>ผู้บริโภคไทย 33%* ซื้อผ่าน social commerce เป็นช่องทางหลัก และ 31%* ค้นพบสินค้าใหม่จากไลฟ์</p></div>
+          <div><a href="https://claude.ai/artifact/BejWDDdidAWxACuk4dVKRe">Social commerce and livestreams</a><p>33%* of Thai consumers buy mainly through social commerce, and 31%* discover new products through livestreams.</p><a class="read" href="https://claude.ai/artifact/BejWDDdidAWxACuk4dVKRe">Read article →</a></div>
           <time datetime="2026-12-12">12 Dec 2026</time>
         </li>
         <li>
           <svg viewBox="0 0 56 56" aria-hidden="true"><rect width="56" height="56" rx="10" fill="#3FA7B5"/><path d="M14 40 L28 16 L42 40 Z" fill="#0a0a0b"/><circle cx="28" cy="34" r="4" fill="#7DCFDA"/></svg>
-          <div><a href="https://claude.ai/artifact/N4APYTaQxCigmHp6pQZoN2">คอนเทนต์ Lo-Fi และความจริงใจ (Lo-Fi and authentic content)</a><p>Gen Z ชอบดีไซน์และคอนเทนต์ที่ดูจริง แต่ตัวเลขส่วนใหญ่มาจากรายงานของ TikTok และยังไม่ได้ตรวจสอบ*</p></div>
+          <div><a href="https://claude.ai/artifact/N4APYTaQxCigmHp6pQZoN2">Lo-Fi and authentic content</a><p>Gen Z prefers design and content that feels real, but most of the figures come from TikTok reports and have not been verified*.</p><a class="read" href="https://claude.ai/artifact/N4APYTaQxCigmHp6pQZoN2">Read article →</a></div>
           <time datetime="2026-12-11">11 Dec 2026</time>
         </li>
         <li>
           <svg viewBox="0 0 56 56" aria-hidden="true"><rect width="56" height="56" rx="10" fill="#0a0a0b"/><path d="M12 16 H44 V36 H26 L18 43 V36 H12 Z" fill="#7DCFDA"/><rect x="18" y="22" width="20" height="3" rx="1.5" fill="#0a0a0b"/><rect x="18" y="28" width="13" height="3" rx="1.5" fill="#0a0a0b"/></svg>
-          <div><a href="https://claude.ai/artifact/DZYsyo5hV2PB35RLmjNfND">ChatGPT กับการค้นหาสินค้าในไทย (ChatGPT product research in Thailand)</a><p>ผู้ใช้ไทยค้นหาข้อมูลสินค้าใน ChatGPT มากที่สุดในหมวดอิเล็กทรอนิกส์ 33%*</p></div>
+          <div><a href="https://claude.ai/artifact/DZYsyo5hV2PB35RLmjNfND">ChatGPT product research in Thailand</a><p>Thai users search for product information on ChatGPT most in electronics, at 33%*.</p><a class="read" href="https://claude.ai/artifact/DZYsyo5hV2PB35RLmjNfND">Read article →</a></div>
           <time datetime="2026-12-11">11 Dec 2026</time>
         </li>
+        <li>
+          <svg viewBox="0 0 56 56" aria-hidden="true"><rect width="56" height="56" rx="10" fill="#0a0a0b"/><rect x="11" y="30" width="8" height="14" rx="2" fill="#7DCFDA"/><rect x="24" y="30" width="8" height="14" rx="2" fill="#3FA7B5"/><rect x="37" y="30" width="8" height="14" rx="2" fill="#7DCFDA"/><line x1="8" y1="25" x2="48" y2="25" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg>
+          <div><a href="https://claude.ai/artifact/HhuQRuozKi2S8WmKUrKiy3">Marketing budgets flat for 2027</a><p>78.99%* of marketing executives plan no budget increase for 2027, and budgets are expected to fall by an average of 3.32%*.</p><a class="read" href="https://claude.ai/artifact/HhuQRuozKi2S8WmKUrKiy3">Read article →</a></div>
+          <time datetime="2026-12-07">7 Dec 2026</time>
+        </li>
       </ul>
-      <p class="articles-note">* ยังไม่ชัวร์ ควรตรวจก่อนใช้ (Not yet verified. Check before use.)</p>
     </section>
   </main>
 
@@ -442,6 +474,7 @@
         <ul>
           <li><a href="#combined">WC Combined Market Sales</a></li>
           <li><a href="#ec">EC Market</a></li>
+          <li><a href="#ecommerce">E-Commerce Price Tracking</a></li>
           <li><a href="#wc">WC U&amp;A Tracking</a></li>
         </ul>
       </div>
@@ -450,7 +483,7 @@
         <p>Dashboards are not stored on this page. Each dashboard asks for its own login.</p>
       </div>
     </div>
-    <div class="copy">© Dashboard Hub</div>
+    <div class="copy">&copy; 2026 DSGT. All rights reserved. Copyright for DSGT internal use only. Not for distribution outside the organization.</div>
   </footer>
 
 <script>
